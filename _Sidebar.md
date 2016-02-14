@@ -1,3 +1,3 @@
 |English  |Polski       |
 |:--------|------------:|
-|[[Home page|wiki]]|[[Strona główna|Strona-głowna]]|
+|[Home page](https://github.com/Epic3lite/PolishTale/wiki)|[[Strona główna|Strona-głowna]]|
