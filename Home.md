@@ -1,5 +1,5 @@
 #PolishTale Wiki
-[[#####Po Polsku|Strona-głowna]]
+[[Po Polsku|Strona-głowna]]
 
 Undertale is very hard to translate, because it uses lots of idioms and puns. I have to approximate their meaning and try to convey their message as best as I can, however the right effect is not always achieved. The wiki is mostly dedicated to discussing how to best translate some of the puns and other quirks of Undertale.
 
