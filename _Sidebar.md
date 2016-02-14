@@ -1,3 +1,3 @@
 |English  |Polski       |
 |:--------|------------:|
-|Home page|[[Strona główna|Strona-głowna]]|
+|[[Home page|wiki]]|[[Strona główna|Strona-głowna]]|
