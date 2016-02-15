@@ -9,4 +9,4 @@ Undertale is very hard to translate, because it uses lots of idioms and puns. I 
  * Dialogue
  * Other
 
-(NB: I am going to add pages as I go throughout translating them. Feel free to add to the pages with your own ideas and theories as to how to best translate the game :smiley: )
+(NB: I am going to add pages as I go about translating them. Feel free to add to the pages with your own ideas and theories as to how to best translate the game :smiley: )
